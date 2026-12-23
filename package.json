@@ -1,0 +1,50 @@
+{
+  "name": "opencode-newapi-usage",
+  "version": "1.0.0",
+  "description": "View New API (new-api) call logs, token usage and cost directly inside OpenCode: Desktop panel, TUI page and an agent tool.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.tsx",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "src",
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "new-api",
+    "newapi",
+    "token-usage",
+    "llm-usage"
+  ],
+  "engines": {
+    "opencode": ">=2.6.0 <3.0.0",
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p gui/tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.6.6"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode/theme": "2.6.6",
+    "@opentui/core": "0.9.18",
+    "@opentui/solid": "0.9.18",
+    "@types/node": "^24.0.0",
+    "solid-js": "1.9.17",
+    "typescript": "^5.9.0"
+  }
+}

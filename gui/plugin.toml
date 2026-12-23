@@ -1,0 +1,8 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "newapi-usage"
+name = "NewAPI 调用记录"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "在 OpenCode 中直接查看 New API 网关的模型调用记录、token 用量与费用"
+capabilities = ["server-rpc"]

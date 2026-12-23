@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# npm pack output
+*.tgz
+
+# logs & local debug files
+*.log
+debug.log
+npm-debug.log*
+
+# build output
+dist/
+build/
+
+# editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
